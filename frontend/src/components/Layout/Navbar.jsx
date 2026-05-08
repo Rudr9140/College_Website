@@ -17,7 +17,7 @@ export default function Navbar() {
     { name: "Home", path: "/" },
     { name: "Gallery", path: "/gallery" },
     { name: "Notices", path: "/notices" },
-    { name: "Results", path: "/results" },
+    { name: "PYQ's", path: "/results" },
     { name: "Achievements", path: "/achievements" },
     { name: "Placements", path: "/placements" },
   ];
