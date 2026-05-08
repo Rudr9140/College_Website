@@ -30,7 +30,7 @@ export default function Navbar() {
             <Link to="/" className="flex items-center gap-2">
               <GraduationCap className="h-8 w-8 text-blue-600" />
               <span className="font-bold text-xl text-slate-900 tracking-tight">
-                Zenith College of Engineering
+                IET Students Hub
               </span>
             </Link>
           </div>
